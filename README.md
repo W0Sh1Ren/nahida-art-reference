@@ -2,6 +2,8 @@
 
 纳西妲（Nahida，小吉祥草王）绘图参考图集：一套从 Blender / Unity 模型导出的正交视图与局部拆层图，用于插画、头像、同人图、改图和提示词还原度检查。
 
+在线浏览：<https://w0sh1ren.github.io/nahida-art-reference/>（在仓库 Settings → Pages 里选择 `main` / `/(root)` 后生效）
+
 ## 内容
 
 | 路径 | 说明 |
@@ -11,7 +13,7 @@
 | `references/*.png` | 参考图：八视图、面部与发型、发饰与叶片、衣领与裙摆、披风与后领 |
 | `纳西妲绘图总览.png` | 全部参考图总览 |
 | `纳西妲速览.png` | 速览图 |
-| `纳西妲参考图册.html` | HTML 版参考图册 |
+| `index.html` | HTML 版参考图册（GitHub Pages 首页） |
 | `agents/` | agent 配置 |
 
 ## 使用约定
