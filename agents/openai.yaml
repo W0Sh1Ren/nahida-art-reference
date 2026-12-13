@@ -1,0 +1,4 @@
+interface:
+  display_name: "纳西妲绘图参考"
+  short_description: "用 Blender 多视角参考图核对纳西妲的发饰、瞳纹、衣装与叶片细节"
+  default_prompt: "请用 $nahida-art-reference 查看相关角度的原模型图，按我的构图绘制纳西妲并核对细节。"
